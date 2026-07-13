@@ -1,0 +1,4 @@
+# Secrets et inventaires réels
+.env
+inventory.json
+*.log
